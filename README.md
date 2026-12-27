@@ -43,3 +43,18 @@ I'm currently writing at **[temporal imprints](https://temporalimprints.vercel.a
 <!-- LOG:END -->
 
 Elsewhere: [Omnitudo](https://omnitudo.wordpress.com) (main site, paused) · [Asi Burn the Books](https://asiburnthebooks.wordpress.com) (books) · [earlier film and archiving posts](https://temporalimprints.wordpress.com)
+
+## Support my work
+
+If my writing or tools have been useful to you, you can help keep them going. Donations support my personal projects only, not UPFI or the Philippine Labor Movement Archive.
+
+<p align="center">
+  <img src="gcash-qr.png" width="300" alt="GCash QR code for supporters in the Philippines">
+  &nbsp;&nbsp;
+  <a href="https://www.paypal.com/qrcodes/p2pqrc/2RGYF5VMTHW54"><img src="paypal-qr.png" width="300" alt="PayPal QR code for supporters abroad"></a>
+</p>
+<p align="center">On your phone? <a href="https://www.paypal.com/qrcodes/p2pqrc/2RGYF5VMTHW54">Open PayPal</a>, or save the GCash code and upload it in the GCash app.</p>
+
+---
+
+<p align="center"><img src="pasko-banner.gif" width="100%" alt="Maligayang Pasko!"></p>
