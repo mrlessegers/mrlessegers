@@ -22,7 +22,9 @@
 
 ## Writing
 
-I'm currently writing at **[temporal imprints](https://temporalimprints.vercel.app/)**, an online diary on film and archiving. Latest posts:
+I'm currently writing at **[temporal imprints](https://temporalimprints.vercel.app/)**, an online diary on film and archiving.
+
+**From the blog**
 
 <!-- BLOG:START -->
 - [Claude and I](https://temporalimprints.vercel.app/blog/2026/claude-and-i/) · 2026-12-06
@@ -31,5 +33,13 @@ I'm currently writing at **[temporal imprints](https://temporalimprints.vercel.a
 - [Filipiñana (2026)](https://temporalimprints.vercel.app/blog/2026/filipinana-2026/) · 2026-09-08
 - [Midyear Slump](https://temporalimprints.vercel.app/blog/2026/midyear-slump/) · 2026-08-25
 <!-- BLOG:END -->
+
+**From the log:** [Helioslog 2.0](https://temporalimprints.vercel.app/helioslog-2/), a daily record of what I'm reading, writing and building. Latest entries:
+
+<!-- LOG:START -->
+- [2026-12-27](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-27): It’s a Sunday morning. I’m beginning with Of Grammatology unto the last four pages before Part 4.
+- [2026-12-26](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-26): It’s almost done. I’m taking a break by playing three games…
+- [2026-12-25](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-25): Reading Derrida’s Of Grammatology.
+<!-- LOG:END -->
 
 Elsewhere: [Omnitudo](https://omnitudo.wordpress.com) (main site, paused) · [Asi Burn the Books](https://asiburnthebooks.wordpress.com) (books) · [earlier film and archiving posts](https://temporalimprints.wordpress.com)
