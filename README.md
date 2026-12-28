@@ -37,9 +37,9 @@ I'm currently writing at **[temporal imprints](https://temporalimprints.vercel.a
 **From the log:** [Helioslog 2.0](https://temporalimprints.vercel.app/helioslog-2/), a daily record of what I'm reading, writing and building. Latest entries:
 
 <!-- LOG:START -->
-- [2026-12-27](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-27): It’s a Sunday morning. I’m beginning with Of Grammatology unto the last four pages before Part 4.
+- [2026-12-28](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-28): Post-Walking Dead Day 1 and I’m still thinking of I want to play The Walking Dead: Michone. Or I just skip this?
+- [2026-12-27](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-27): I’m done with Walking Death Season 4. Definitely one of the best games I’ve played ever. Better than the series!
 - [2026-12-26](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-26): It’s almost done. I’m taking a break by playing three games…
-- [2026-12-25](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-25): Reading Derrida’s Of Grammatology.
 <!-- LOG:END -->
 
 Elsewhere: [Omnitudo](https://omnitudo.wordpress.com) (main site, paused) · [Asi Burn the Books](https://asiburnthebooks.wordpress.com) (books) · [earlier film and archiving posts](https://temporalimprints.wordpress.com)
