@@ -37,9 +37,9 @@ I'm currently writing at **[temporal imprints](https://temporalimprints.vercel.a
 **From the log:** [Helioslog 2.0](https://temporalimprints.vercel.app/helioslog-2/), a daily record of what I'm reading, writing and building. Latest entries:
 
 <!-- LOG:START -->
+- [2026-12-30](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-30): Im back to reading the last chapter of Derrida’s Of Grammatology. p. 271 of 316.
 - [2026-12-29](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-29): At SM Ilawod Coffee with HS Friend, Felice. Done with oral prophylaxis. Prospects for now: continue with Claude.
 - [2026-12-28](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-28): I’ve just finished three chapters of Call of Cthulhu and it was fuckin’ eye-mazing. The gothic feels is over the top!
-- [2026-12-27](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-27): I’m done with Walking Death Season 4. Definitely one of the best games I’ve played ever. Better than the series!
 <!-- LOG:END -->
 
 Elsewhere: [Omnitudo](https://omnitudo.wordpress.com) (main site, paused) · [Asi Burn the Books](https://asiburnthebooks.wordpress.com) (books) · [earlier film and archiving posts](https://temporalimprints.wordpress.com)
