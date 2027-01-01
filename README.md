@@ -37,9 +37,9 @@ I'm currently writing at **[temporal imprints](https://temporalimprints.vercel.a
 **From the log:** [Helioslog 2.0](https://temporalimprints.vercel.app/helioslog-2/), a daily record of what I'm reading, writing and building. Latest entries:
 
 <!-- LOG:START -->
+- [2027-01-01](https://temporalimprints.vercel.app/helioslog-2/#d-2027-01-01): @ Chapter 8 of the Call of Cthulhu.
+- [2026-12-31](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-31): Done helping with all the necessary preps for New Year’s Eve.
 - [2026-12-30](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-30): Large changes for 2027: Cancelling Netflix for good. Google One is also cancelled because of a mistake.
-- [2026-12-29](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-29): At SM Ilawod Coffee with HS Friend, Felice. Done with oral prophylaxis. Prospects for now: continue with Claude.
-- [2026-12-28](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-28): I’ve just finished three chapters of Call of Cthulhu and it was fuckin’ eye-mazing. The gothic feels is over the top!
 <!-- LOG:END -->
 
 Elsewhere: [Omnitudo](https://omnitudo.wordpress.com) (main site, paused) · [Asi Burn the Books](https://asiburnthebooks.wordpress.com) (books) · [earlier film and archiving posts](https://temporalimprints.wordpress.com)
