@@ -37,7 +37,7 @@ I'm currently writing at **[temporal imprints](https://temporalimprints.vercel.a
 **From the log:** [Helioslog 2.0](https://temporalimprints.vercel.app/helioslog-2/), a daily record of what I'm reading, writing and building. Latest entries:
 
 <!-- LOG:START -->
-- [2027-01-01](https://temporalimprints.vercel.app/helioslog-2/#d-2027-01-01): @ Chapter 8 of the Call of Cthulhu.
+- [2027-01-01](https://temporalimprints.vercel.app/helioslog-2/#d-2027-01-01): Done playing Call of Cthulhu, it was relatively so-so.
 - [2026-12-31](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-31): Done helping with all the necessary preps for New Year’s Eve.
 - [2026-12-30](https://temporalimprints.vercel.app/helioslog-2/#d-2026-12-30): Large changes for 2027: Cancelling Netflix for good. Google One is also cancelled because of a mistake.
 <!-- LOG:END -->
